@@ -1,0 +1,45 @@
+.outerBox {
+    border: 3px solid black;
+    width: fit-content;
+    display: grid; 
+    grid-template-columns: repeat(3, 100px);
+    gap: 3px;
+    background-color: black;
+    margin: 50px;
+}
+
+.box {
+    width: px;
+    height: 100px;
+    cursor: pointer;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: red;
+    font-size: 64px;
+
+}
+
+.box:hover {
+    background-color: lightgrey;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+.heading {
+    margin-bottom: 100px;
+    font-size: 48px;
+    font-weight: bolder;
+}
+
+.button{
+    padding: 10px;
+    width: 100px;
+}
+
