@@ -59,6 +59,7 @@ resetButton.addEventListener("click", () => {
     boxes.forEach(function(box) {
         box.innerHTML = ""
     })
+    game = true;
 }) 
 
 
